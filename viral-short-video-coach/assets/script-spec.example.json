@@ -1,0 +1,31 @@
+{
+  "product_keywords": ["XX 花盆", "XX牌", "XX花盆厂"],
+  "idea_proven": true,
+  "hook": {
+    "text": "50°C 晒 30 天，这个黑塑料盆会裂吗？",
+    "seconds": 2.0,
+    "types": ["curiosity"],
+    "one_sentence": true,
+    "share_test": true
+  },
+  "segments": ["hook", "problem", "story", "payoff"],
+  "captions_all": true,
+  "shots": [
+    {"id": 1, "start": 0, "end": 2, "new_info": true},
+    {"id": 2, "start": 2, "end": 4, "new_info": true},
+    {"id": 3, "start": 4, "end": 6, "new_info": true},
+    {"id": 4, "start": 6, "end": 8, "new_info": true},
+    {"id": 5, "start": 8, "end": 11, "new_info": true},
+    {"id": 6, "start": 11, "end": 13, "new_info": true},
+    {"id": 7, "start": 13, "end": 15, "new_info": true},
+    {"id": 8, "start": 15, "end": 18, "new_info": true},
+    {"id": 9, "start": 18, "end": 20, "new_info": true},
+    {"id": 10, "start": 20, "end": 22, "new_info": true},
+    {"id": 11, "start": 22, "end": 24, "new_info": true},
+    {"id": 12, "start": 24, "end": 26, "new_info": true},
+    {"id": 13, "start": 26, "end": 28, "new_info": true},
+    {"id": 14, "start": 28, "end": 30, "new_info": true}
+  ],
+  "score": 19,
+  "red_lines": []
+}
